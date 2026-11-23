@@ -560,12 +560,6 @@ local function onEvent(_, event, ...)
       if TransmogFrame and TransmogFrame.CharacterPreview then
          registerExternalModel(TransmogFrame.CharacterPreview.ModelScene)
       end
-   elseif event == "PORTRAITS_UPDATED" then
-      for _, state in pairs(animatedPortraits) do
-         if state.unit then
-            updateUnitModel(state)
-         end
-      end
    elseif event == "UNIT_PORTRAIT_UPDATE" then
       ---@type UnitToken
       local unit = ...
@@ -640,7 +634,6 @@ local function init()
 
    f:SetScript("OnEvent", onEvent)
    f:RegisterEvent("PLAYER_LOGIN")
-   f:RegisterEvent("PORTRAITS_UPDATED")
    f:RegisterEvent("UNIT_PORTRAIT_UPDATE")
    if CLIENT_IS_FOREVER then
       f:RegisterEvent("INSPECT_READY")
