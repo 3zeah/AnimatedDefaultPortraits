@@ -75,6 +75,7 @@ do
         CreatureId.MANNEQUIN_IN_DORNOGAL_4,
         CreatureId.MANNEQUIN_IN_DUN_MOROGH,
         CreatureId.MANNEQUIN_IN_DUROTAR,
+        CreatureId.PICKED_CARCASS,
         CreatureId.MIDSUMMER_MANNEQUIN,
         CreatureId.MANNEQUIN_IN_SILVERMOON_CITY,
         CreatureId.MANNEQUIN_IN_SILVERMOON_CITY_2,
