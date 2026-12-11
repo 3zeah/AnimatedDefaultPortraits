@@ -67,6 +67,7 @@ end
 
 do
     local INANIMATE_CREATURES = Set(
+        CreatureId.MULGRIS_DEEPRIVER,
         CreatureId.MANNEQUIN,
         CreatureId.LIFELIKE_DOLL,
         CreatureId.MANNEQUIN_IN_DORNOGAL,

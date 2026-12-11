@@ -51,6 +51,7 @@ lib.TextureFileId = {
 
 ---@enum NpcId
 lib.CreatureId = {
+    MULGRIS_DEEPRIVER = 10739,
     MANNEQUIN = 185672,
     LIFELIKE_DOLL = 191463,
     MANNEQUIN_IN_DORNOGAL = 220968,
