@@ -150,6 +150,12 @@
         // teron gorefiend gets captured by HumanMaleWarriorHeavy_Ghost, because the blacklisted
         // animation is essentially just leaning somewhat, which is similar to teron just standing
         // 126143: {["Standard"]: BlacklistIdle([])}, TODO
+        123544: {["Mists", "TBC", "Vanilla"]: BlacklistIdle([1])}, // dragonspawn clips into camera
+        123553: {["Mists", "TBC", "Vanilla"]: BlacklistIdle([1])}, // ^
+        356425: {["Standard"]: BlacklistIdle([1])}, // ^
+        123600: {["Mists", "Standard"]: BlacklistIdle([1])}, // ^
+        123577: {["Vanilla", "TBC"]: BlacklistIdle([1])}, // ^
+        123554: {["TBC"]: BlacklistIdle([1])}, // ^
     },
     // fdid -> [game types], or all game types if empty
     // completely skip processing the given model

@@ -16,6 +16,10 @@ local u={[2]=0.04}
 t[1633330]=u--creature/foxpet/foxpet.m2
 end
 do
+local u={[2]=0.08}
+t[123600]=u--Creature/DragonSpawnNexus/DragonSpawnArmoredNexus.m2
+end
+do
 local u={[2]=0.09,[3]=0.09}
 t[121942]=u--Character/Skeleton/Male/SkeletonMale.m2
 end

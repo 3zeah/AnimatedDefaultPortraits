@@ -13,18 +13,19 @@ local t10={[2]=0.04}
 local t11={[2]=0.05}
 local t12={[2]=0.05}
 local t13={[2]=0.07,[3]=0.07,[4]=0.07}
-local t14={[2]=0.09}
-local t15={[2]=0.09,[3]=0.09}
-local t16={[2]=0.1}
+local t14={[2]=0.08}
+local t15={[2]=0.09}
+local t16={[2]=0.09,[3]=0.09}
 local t17={[2]=0.1}
-local t18={[2]=0.11}
+local t18={[2]=0.1}
 local t19={[2]=0.11}
 local t20={[2]=0.11}
-local t21={[2]=0.21}
-local t22={[2]=0.25,[3]=0.25,[4]=0.25}
-local t23={[2]=0.5}
-local t24={[3]=0.03}
-local t25={[-4]=1}
+local t21={[2]=0.11}
+local t22={[2]=0.21}
+local t23={[2]=0.25,[3]=0.25,[4]=0.25}
+local t24={[2]=0.5}
+local t25={[3]=0.03}
+local t26={[-4]=1}
 select(2,...).ANIMATION_OVERRIDES={
 [122961]=t0,--Creature/ArcticCondor/ArcticCondor.M2
 [123137]=t0,--Creature/CarrionBird/CarrionBird.M2
@@ -182,38 +183,48 @@ select(2,...).ANIMATION_OVERRIDES={
 [7582295]=t11,--models/unknown/unk_exp00_7582295/7582295.m2
 [123830]=t12,--Creature/Felbat/BatTaxi.M2
 [997378]=t13,--Character/Scourge/Female/ScourgeFemale_HD.m2
-[125741]=t14,--Creature/RocketChicken/RocketChicken.M2
-[1593263]=t14,--creature/rocketchicken2/rocketchicken2.m2
-[123299]=t15,--Creature/CrackElf/CrackElfMale.m2
-[124827]=t15,--Creature/MadScientist/MadScientist.M2
-[126131]=t15,--Creature/TempDeathGuard/DeathGuard.m2
-[126137]=t15,--Creature/TempScourgeMaleNPC/ScourgeMaleNPC.m2
-[336502]=t15,--Creature/MadScientist/MadScientistNoBackpack.m2
-[8527347]=t16,--models/creature/unk_exp00_8527347/8527347.m2
-[124235]=t17,--Creature/GOLEMHARVEST/GolemHarvest.M2
-[321131]=t18,--Creature/MistFox/MistFox.M2
-[970920]=t18,--Creature/FrostwolfPup/FrostWolfPup.m2
-[985435]=t18,--Creature/FrostwolfPup/FrostWolfPup_Shadow.m2
-[985504]=t18,--Creature/FrostwolfPup/FrostWolfPup_Fire.m2
-[1056733]=t18,--Creature/FrostwolfPup/FrostWolfPup_Fel.m2
-[1278117]=t18,--Creature/WolfBoss/WolfBoss.m2
-[1373320]=t18,--creature/Worg/Worg.m2
-[123200]=t19,--Creature/Chicken/Chicken.M2
-[1521038]=t19,--creature/mechanicalchicken/mechanicalchicken.m2
-[1521039]=t20,--creature/silkiechicken/silkiechicken.m2
-[4096362]=t20,--creature/progenitorchicken/progenitorchicken.m2
-[624385]=t21,--Creature/LilliansSoul/LilliansSoul.M2
-[1838582]=t22,--character/scourge/female/scourgefemale_hd_sdr.m2
-[2123315]=t22,--creature/forsakendreadguard_f/forsakendreadguard_f.m2
-[126570]=t23,--Creature/Zombie/Zombie.M2
-[126571]=t23,--Creature/Zombie/ZombieArm.M2
-[126575]=t23,--Creature/Zombie/ZombieSword.M2
-[1888300]=t23,--creature/zombie2/zombie2.m2
-[1888304]=t23,--creature/zombieburnt/zombieburnt.m2
-[4281540]=t24,--character/companionpterrodax/companionpterrodax.m2
-[7136769]=t24,--Creature/MythicHexEagleMount/MythicHexEagleMount.m2
-[7197176]=t24,--Creature/HexEagle/HexEagle.m2
-[125576]=t25,--Creature/Rat/Rat.M2
-[1141018]=t25,--Creature/Rat2/Rat2.m2
-[3855433]=t25,--creature/brokerrat/brokerrat.m2
+[123543]=t14,--Creature/DragonSpawn/DragonSpawn.M2
+[123544]=t14,--Creature/DragonSpawn/DragonSpawnArmored.M2
+[123553]=t14,--Creature/DragonSpawn/DragonSpawnGreater.M2
+[123554]=t14,--Creature/DragonSpawn/DragonSpawnOverlord.M2
+[123555]=t14,--Creature/DragonSpawn/DragonSpawnOverlordNexus.M2
+[123570]=t14,--Creature/DragonSpawnArmoredDarkshade/DragonSpawnArmoredDarkshade.M2
+[123577]=t14,--Creature/DragonSpawnCaster/DragonSpawnCaster.m2
+[123598]=t14,--Creature/DRAGONSPAWNDARKSHADE/DragonSpawnDarkshade.M2
+[123603]=t14,--Creature/DRAGONSPAWNOVERLORDDARKSHADE/DragonSpawnOverlordDarkshade.M2
+[356425]=t14,--Creature/DragonSpawn/DragonSpawnTwilight.M2
+[125741]=t15,--Creature/RocketChicken/RocketChicken.M2
+[1593263]=t15,--creature/rocketchicken2/rocketchicken2.m2
+[123299]=t16,--Creature/CrackElf/CrackElfMale.m2
+[124827]=t16,--Creature/MadScientist/MadScientist.M2
+[126131]=t16,--Creature/TempDeathGuard/DeathGuard.m2
+[126137]=t16,--Creature/TempScourgeMaleNPC/ScourgeMaleNPC.m2
+[336502]=t16,--Creature/MadScientist/MadScientistNoBackpack.m2
+[8527347]=t17,--models/creature/unk_exp00_8527347/8527347.m2
+[124235]=t18,--Creature/GOLEMHARVEST/GolemHarvest.M2
+[321131]=t19,--Creature/MistFox/MistFox.M2
+[970920]=t19,--Creature/FrostwolfPup/FrostWolfPup.m2
+[985435]=t19,--Creature/FrostwolfPup/FrostWolfPup_Shadow.m2
+[985504]=t19,--Creature/FrostwolfPup/FrostWolfPup_Fire.m2
+[1056733]=t19,--Creature/FrostwolfPup/FrostWolfPup_Fel.m2
+[1278117]=t19,--Creature/WolfBoss/WolfBoss.m2
+[1373320]=t19,--creature/Worg/Worg.m2
+[123200]=t20,--Creature/Chicken/Chicken.M2
+[1521038]=t20,--creature/mechanicalchicken/mechanicalchicken.m2
+[1521039]=t21,--creature/silkiechicken/silkiechicken.m2
+[4096362]=t21,--creature/progenitorchicken/progenitorchicken.m2
+[624385]=t22,--Creature/LilliansSoul/LilliansSoul.M2
+[1838582]=t23,--character/scourge/female/scourgefemale_hd_sdr.m2
+[2123315]=t23,--creature/forsakendreadguard_f/forsakendreadguard_f.m2
+[126570]=t24,--Creature/Zombie/Zombie.M2
+[126571]=t24,--Creature/Zombie/ZombieArm.M2
+[126575]=t24,--Creature/Zombie/ZombieSword.M2
+[1888300]=t24,--creature/zombie2/zombie2.m2
+[1888304]=t24,--creature/zombieburnt/zombieburnt.m2
+[4281540]=t25,--character/companionpterrodax/companionpterrodax.m2
+[7136769]=t25,--Creature/MythicHexEagleMount/MythicHexEagleMount.m2
+[7197176]=t25,--Creature/HexEagle/HexEagle.m2
+[125576]=t26,--Creature/Rat/Rat.M2
+[1141018]=t26,--Creature/Rat2/Rat2.m2
+[3855433]=t26,--creature/brokerrat/brokerrat.m2
 }

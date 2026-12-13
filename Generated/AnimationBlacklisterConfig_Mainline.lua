@@ -30,3 +30,7 @@ do
 local u={[2]=0.17}
 t[667646]=u--Creature/peacock/peacock.m2
 end
+do
+local u={[2]=0.5}
+t[123600]=u--Creature/DragonSpawnNexus/DragonSpawnArmoredNexus.m2
+end
