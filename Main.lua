@@ -70,6 +70,7 @@ local function refreshWhetherDisabled(self)
    local shouldBeEnabled = not self.blocked
        and self.textureIsPortrait
        and self.hasModel
+       and self.unit
    if shouldBeEnabled then
       if self.disabled ~= false then
          self.disabled = false
@@ -453,8 +454,14 @@ local function setAnimatedPortraitTexture(portraitTexture, unit, disableMasking)
       portraitsNotToAnimate[portraitTexture] = true
       return
    end
-   state.unit = unit
+   local notSecretUnit = NilIfSecretValue(unit)
+   state.unit = notSecretUnit
    setWhetherTextureIsPortrait(state, true)
+   if not notSecretUnit then
+      state.guid = nil
+      -- expect this animated portrait to be disabled above, because `nil` unit
+      return
+   end
    -- resetting unit and refreshing camera will visibly reset the portrait:
    -- only do it when absolutely necessary, and let `UNIT_PORTRAIT_UPDATE`
    -- handle when the portrait unit changed appearance
@@ -463,7 +470,7 @@ local function setAnimatedPortraitTexture(portraitTexture, unit, disableMasking)
    -- target), then we can no longer rely on `UNIT_PORTRAIT_UPDATE`: it is
    -- imperative that we do not skip any model updates then: the portrait is
    -- inactive if the animated portrait is not visible but also not disabled
-   local guid = NilIfSecretValue(UnitGUID(unit))
+   local guid = NilIfSecretValue(UnitGUID(notSecretUnit))
    if not guid or not state.guid or not state.hasModel or state.dirty
        or state.guid ~= guid then
       state.guid = guid
@@ -562,7 +569,13 @@ local function onEvent(_, event, ...)
       end
    elseif event == "UNIT_PORTRAIT_UPDATE" then
       ---@type UnitToken
-      local unit = ...
+      local unit = NilIfSecretValue(...)
+      -- not sure this can ever happen, and if an update really is sent for a
+      -- secret unit, i am not sure how to deal with it, apart from maybe
+      -- updating every portrait, which would suck...
+      if not unit then
+         return
+      end
       for _, state in pairs(animatedPortraits) do
          if state.unit == unit then
             updateUnitModel(state)
